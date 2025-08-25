@@ -1,6 +1,6 @@
 /* See LICENSE file for copyright and license details. */
 
-/* neo.c, made by Leliel, 2025 (inspired by narkhy's MatrixHasYou.py). */
+/* neo.c, made by sam9, 2025 (inspired by narkhy's MatrixHasYou.py). */
 
 #include <stdio.h>
 #include <stdlib.h>
@@ -74,7 +74,8 @@ main(void)
 	return 0;
 }
 
-void live_type(const char *msg, float delay, float remain)
+void
+live_type(const char *msg, float delay, float remain)
 {
 	char c;
 	while (c = *(msg++)) {
@@ -88,7 +89,8 @@ void live_type(const char *msg, float delay, float remain)
 	printf(IDENTATION);
 }
 
-void variable_live_type(const char *msg, const float *secs, float delay_factor, float remain_factor)
+void
+variable_live_type(const char *msg, const float *secs, float delay_factor, float remain_factor)
 {
 	int i = 0;
        	char c;
